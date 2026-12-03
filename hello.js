@@ -1,1 +1,1 @@
-console.log("HELLO, HSIT");
+console.log("HELLO, hit");
